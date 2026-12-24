@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chévere · Bar restaurante en Sabiñánigo</title>
+<meta name="description" content="Tapas, raciones, carnes y arroces en la plaza de la Constitución de Sabiñánigo. Mira la carta, reserva mesa o llama al 974 48 09 78.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#D9141E">
+<meta property="og:title" content="Chévere, bar restaurante en Sabiñánigo">
+<meta property="og:description" content="Tapas, raciones, carnes y arroces. La carta, en tu móvil.">
+<meta property="og:image" content="https://sistemasmanyaro-dev.github.io/chevere/img/compartir.jpg">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sansita-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/bravas.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/estilo.css">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anima')</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera" id="cabecera">
+  <a class="marca" href="./">Chévere</a>
+  <nav aria-label="Principal">
+    <a class="nav-larga" href="#comandas">Qué hay</a>
+    <a class="nav-larga" href="#visita">Dónde estamos</a>
+    <a class="nav-larga" data-reservas href="#" target="_blank" rel="noopener">Reservar</a>
+    <a class="boton boton-negro" href="carta/">Ver la carta</a>
+  </nav>
+</header>
+
+<main id="contenido">
+  <section class="hero" id="hero" aria-label="Lo que sale de la barra">
+    <p class="grito" id="grito"><span class="g-a" id="ga">¡Una de</span> <span class="g-b" id="gb">bravas!</span></p>
+    <div class="mostrador" aria-hidden="true"></div>
+    <div class="platos" id="platos"></div>
+    <div class="frente">
+      <h1>Bar restaurante en la plaza de la Constitución de Sabiñánigo. Tapas, raciones, menú del día y arroces por encargo.</h1>
+      <div class="mandos">
+        <button type="button" class="redondo" id="antes" aria-label="Plato anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="boton boton-rojo" id="elige">Elige por mí</button>
+        <button type="button" class="redondo" id="despues" aria-label="Plato siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button type="button" class="redondo" id="pausa" aria-label="Parar el movimiento"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M9 6v12M15 6v12"/><path class="p2" d="M9 6l9 6-9 6z"/></svg></button>
+      </div>
+      <a class="ir" id="ir" href="carta/#bravas"><span id="irNombre">Patatas bravas</span><b id="irPrecio">5,50 €</b></a>
+    </div>
+  </section>
+
+  <section class="comandas" id="comandas">
+    <h2>¿Qué te pongo?</h2>
+    <div class="riel" id="riel"><div class="barra-riel" aria-hidden="true"></div><ul id="tickets"></ul></div>
+  </section>
+
+  <section class="chuleton">
+    <img src="img/chuleton.webp" alt="Chuletón a la parrilla recién cortado" width="1440" height="1800" loading="lazy">
+    <div class="chuleton-texto">
+      <h2>Un kilo de chuletón</h2>
+      <p>Vaca madurada, patata asada y pimientos de Padrón. Se pide para uno y casi siempre acaba en el centro.</p>
+      <a class="boton boton-rojo" href="carta/#brasa">Ver las carnes</a>
+    </div>
+  </section>
+
+  <section class="encargo">
+    <img class="paella" src="img/arroz.webp" alt="Paella de marisco" width="1100" height="735" loading="lazy">
+    <div class="encargo-texto">
+      <h2>El arroz se encarga</h2>
+      <p>Paella de marisco o arroz con bogavante. Nos dices cuántos sois y a qué hora, y sale a su punto.</p>
+      <a class="boton boton-negro" data-tel href="tel:+34974480978">Encargar en el <span data-telnum>974 48 09 78</span></a>
+    </div>
+  </section>
+
+  <section class="impresora" id="impresora">
+    <div class="impresora-texto">
+      <h2>La carta, a tu móvil</h2>
+      <p class="solo-ancho">Apunta con la cámara y se abre. Ve sumando platos en tu comanda y enséñasela a quien te atienda.</p>
+      <p class="solo-movil">Ve sumando platos en tu comanda y enséñasela a quien te atienda.</p>
+      <a class="boton boton-rojo" href="carta/">Abrir la carta</a>
+    </div>
+    <div class="maquina">
+      <div class="ranura" aria-hidden="true"></div>
+      <div class="salida"><div class="papel" id="papel">
+        <strong>Chévere</strong>
+        <span class="linea">Plaza de la Constitución, 6</span>
+        <span class="qr" data-qr="carta/"></span>
+        <span class="linea grande">Escanea y mira la carta</span>
+        <span class="linea">Gracias por venir</span>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="visita" id="visita">
+    <img class="visita-foto" src="img/mesa.webp" alt="" width="1800" height="1198" loading="lazy">
+    <div class="visita-caja">
+      <h2>Juntad mesas</h2>
+      <p>Hay barra, comedor y terraza. Si venís unos cuantos, mejor reservad.</p>
+      <dl>
+        <div><dt>Dónde</dt><dd><span data-direccion></span><br><span data-ciudad></span></dd></div>
+        <div><dt>Cuándo</dt><dd><span data-horario></span><br><span class="estado" data-estado></span></dd></div>
+      </dl>
+      <div class="acciones">
+        <a class="boton boton-rojo" data-reservas href="#" target="_blank" rel="noopener">Reservar mesa</a>
+        <a class="boton boton-linea" data-tel href="#">Llamar</a>
+        <a class="boton boton-linea" data-mapa href="#" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="marca">Chévere</p>
+  <p><a data-ig href="#" target="_blank" rel="noopener">Instagram</a><a data-fb href="#" target="_blank" rel="noopener">Facebook</a><a href="carta/">Carta</a></p>
+  <p class="nota">Propuesta de diseño. Los precios y las fotos son de muestra.</p>
+</footer>
+
+<script src="js/datos.js"></script>
+<script src="js/qrcode.min.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/portada.js"></script>
+</body>
+</html>

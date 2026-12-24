@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carta · La Tahona de la Era</title>
+<meta name="description" content="La carta de La Tahona de la Era, en Sabiñánigo: cafés, fríos, bollería, tartas y tostadas.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4E5835">
+<link rel="icon" href="../img/logo.webp" type="image/webp">
+<link rel="preload" href="../fonts/league-spartan.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/carta.css">
+</head>
+<body>
+<header class="tapa">
+  <div class="tapa-barra">
+    <a class="volver" href="../" data-t="volver">Volver a la portada</a>
+    <div class="idiomas" role="group" aria-label="Idioma">
+      <button type="button" data-id="es">ES</button><button type="button" data-id="en">EN</button><button type="button" data-id="fr">FR</button>
+    </div>
+  </div>
+  <img src="../img/logo.webp" width="96" height="96" alt="La Tahona de la Era">
+  <h1 data-t="carta">Carta</h1>
+  <p class="estado" id="estadoCarta"></p>
+</header>
+
+<nav class="saltos" id="saltos" aria-label="Secciones de la carta"><div id="saltosLista"></div></nav>
+
+<main id="lista"></main>
+
+<aside class="lleva">
+  <span class="qr" data-qr="carta/"></span>
+  <p data-t="lleva">Apunta con la cámara y llévate la carta en el móvil.</p>
+</aside>
+
+<footer>
+  <p id="avisoPrecio" data-t="muestra"></p>
+  <p data-t="alergenos"></p>
+</footer>
+
+<dialog class="ficha" id="ficha" aria-labelledby="fNombre">
+  <form method="dialog"><button class="cerrar" data-t-aria="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+  <div class="ficha-foto"><img id="fFoto" alt=""></div>
+  <div class="ficha-texto"><h2 id="fNombre"></h2><b id="fPrecio"></b><p id="fTexto"></p></div>
+</dialog>
+
+<script src="../js/datos.js"></script>
+<script src="../js/qrcode.min.js"></script>
+<script src="../js/comun.js"></script>
+<script src="../js/carta.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Tahona de la Era · Cafetería y panadería en Sabiñánigo</title>
+<meta name="description" content="Café, pan, tartas de queso y tostadas en la avenida del Ejército 42, Sabiñánigo. La tahona de La Era de los Nogales. Abierto todos los días de 8:00 a 14:00.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E7C48C">
+<meta property="og:title" content="La Tahona de la Era">
+<meta property="og:description" content="La cafetería y panadería de La Era de los Nogales, en Sabiñánigo.">
+<meta property="og:image" content="https://sistemasmanyaro-dev.github.io/la-tahona/img/compartir.jpg">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<link rel="preload" href="fonts/league-spartan.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/frappe.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/estilo.css">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anima')</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <a class="marca" href="./" aria-label="La Tahona de la Era, inicio">
+    <img src="img/logo.webp" width="52" height="52" alt="">
+    <span>La Tahona<br>de la Era</span>
+  </a>
+  <nav aria-label="Principal">
+    <a class="nav-larga" href="#vitrina">Vitrina</a>
+    <a class="nav-larga" href="#visita">Visítanos</a>
+    <a class="boton boton-oliva" href="carta/">Ver la carta</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <section class="escena" aria-label="Nuestros cafés">
+    <div class="hero" id="hero">
+      <h1>La cafetería y panadería de La Era de los Nogales, en Sabiñánigo</h1>
+
+      <p class="nombre" aria-live="polite">
+        <span class="mascara izq"><span class="palabra" id="pa">Frappé</span></span>
+        <span class="mascara der"><span class="palabra" id="pb">de caramelo</span></span>
+      </p>
+
+      <div class="disco" aria-hidden="true"></div>
+      <div class="rueda" id="rueda"></div>
+
+      <div class="info" id="info">
+        <p class="info-texto" id="infoTexto">Espresso, leche y hielo picado, con nata y caramelo por encima.</p>
+        <div class="mandos">
+          <button class="flecha" id="antes" type="button" aria-label="Café anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <a class="precio" id="infoPrecio" href="carta/#frappe">4,20 €</a>
+          <button class="flecha" id="despues" type="button" aria-label="Café siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+
+      <a class="qr-hero" href="carta/">
+        <span class="qr" data-qr="carta/"></span>
+        <span>Escanea y abre la carta</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="historia" id="historia">
+    <div class="historia-texto">
+      <h2>Del restaurante con estrella a la barra de tu barrio</h2>
+      <p>La Era de los Nogales, en Sardas, tiene una estrella Michelin. En mayo de 2026 su chef, Toño Rodríguez, y su socio, Armando Périz, abrieron esta tahona para hacer cosas sencillas con el mismo cuidado.</p>
+      <p>La repostería se elabora en Sardas. El pan lo hacemos con Sayón. El café te lo ponemos aquí.</p>
+    </div>
+  </section>
+
+  <section class="vitrina" id="vitrina">
+    <div class="nueces" aria-hidden="true">
+      <img src="img/nuez-1.webp" alt="" loading="lazy">
+      <img src="img/nuez-2.webp" alt="" loading="lazy">
+      <img src="img/nuez-3.webp" alt="" loading="lazy">
+    </div>
+    <h2>Lo que hay hoy en la vitrina</h2>
+    <ul class="balda" id="balda"></ul>
+  </section>
+
+  <section class="llevar" id="llevar">
+    <div class="llevar-texto">
+      <h2>La carta entera, en tu móvil</h2>
+      <p class="solo-ancho">Apunta con la cámara y se abre. No hay que descargar nada, y siempre está al día.</p>
+      <p class="solo-movil">Se abre al momento. No hay que descargar nada, y siempre está al día.</p>
+      <a class="boton boton-oliva" href="carta/">Abrir la carta</a>
+    </div>
+    <div class="mesa" id="mesa">
+      <div class="tablero" aria-hidden="true"></div>
+      <img class="m-latte" src="img/vainilla.webp" alt="" width="617" height="932" loading="lazy">
+      <div class="cartel">
+        <div class="cartel-cara">
+          <img src="img/logo.webp" alt="" width="64" height="64" loading="lazy">
+          <span class="qr" data-qr="carta/" data-logo></span>
+          <strong>Nuestra carta</strong>
+        </div>
+      </div>
+      <img class="m-croissant" src="img/croissant.webp" alt="" width="1000" height="711" loading="lazy">
+    </div>
+  </section>
+
+  <section class="visita" id="visita">
+    <h2><span data-abre>8:00</span> a <span data-cierra>14:00</span>, todos los días</h2>
+    <div class="visita-datos">
+      <p class="estado" id="estado"></p>
+      <address>
+        <span data-direccion>Avenida del Ejército, 42</span><br>
+        <span data-ciudad>22600 Sabiñánigo (Huesca)</span>
+      </address>
+      <div class="visita-acciones">
+        <a class="boton boton-leche" data-mapa href="https://share.google/Hse3eWuaDUyVgSXN8" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="boton boton-linea" data-tel href="tel:+34626035805">Llamar al 626 035 805</a>
+      </div>
+    </div>
+    <img class="visita-cafe" src="img/cappuccino.webp" alt="" width="1000" height="833" loading="lazy">
+  </section>
+</main>
+
+<footer>
+  <p>La Tahona de la Era, de La Era de los Nogales</p>
+  <p><a data-ig href="https://www.instagram.com/latahonadelaera" target="_blank" rel="noopener">Instagram</a> <a href="carta/">Carta</a></p>
+  <p class="nota">Propuesta de diseño. Los precios y las fotos son de muestra.</p>
+</footer>
+
+<script src="js/datos.js"></script>
+<script src="js/qrcode.min.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/portada.js"></script>
+</body>
+</html>

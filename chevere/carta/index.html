@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carta · Chévere</title>
+<meta name="description" content="La carta de Chévere, en Sabiñánigo: tapas, raciones, huevos, arroces, carnes y postres.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#D9141E">
+<link rel="icon" href="../img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/sansita-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/carta.css">
+</head>
+<body>
+<header class="tapa">
+  <div class="tapa-barra">
+    <a class="marca" href="../">Chévere</a>
+    <div class="idiomas" role="group" aria-label="Idioma">
+      <button type="button" data-id="es">ES</button><button type="button" data-id="en">EN</button><button type="button" data-id="fr">FR</button>
+    </div>
+  </div>
+  <h1 data-t="titulo">¿Qué te pongo?</h1>
+  <p data-t="guia"></p>
+</header>
+
+<div class="herramientas">
+  <div class="buscar">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>
+    <input type="search" id="busca" autocomplete="off" enterkeyhint="search">
+  </div>
+  <nav class="saltos" aria-label="Secciones de la carta"><div id="saltos"></div></nav>
+</div>
+
+<main id="lista"></main>
+<p class="nada" id="nada" hidden></p>
+
+<aside class="lleva"><span class="qr" data-qr="carta/"></span><p data-t="lleva"></p></aside>
+
+<footer>
+  <p id="avisoPrecio" data-t="muestra"></p>
+  <p data-t="alergenos"></p>
+  <p><a data-tel href="#"><span data-telnum></span></a></p>
+</footer>
+
+<button type="button" class="barra-comanda" id="abre" hidden><span class="cuenta" id="cuenta">0</span><span data-t="micomanda"></span><b id="total"></b></button>
+
+<dialog class="comanda" id="comanda" aria-labelledby="cTitulo">
+  <div class="papel">
+    <form method="dialog"><button class="cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+    <h2 id="cTitulo" data-t="micomanda"></h2>
+    <p class="hora" id="hora"></p>
+    <label class="mesa"><span data-t="mesa"></span><input id="mesa" inputmode="numeric" maxlength="3" autocomplete="off"></label>
+    <ul id="lineas"></ul>
+    <p class="suma"><span data-t="total"></span><b id="cTotal"></b></p>
+    <p class="ensena" data-t="ensena"></p>
+    <p class="peque" id="cMuestra" data-t="muestra"></p>
+    <button type="button" class="vaciar" id="vaciar" data-t="vaciar"></button>
+  </div>
+</dialog>
+<p class="sr" id="voz" role="status"></p>
+
+<script src="../js/datos.js"></script>
+<script src="../js/qrcode.min.js"></script>
+<script src="../js/comun.js"></script>
+<script src="../js/carta.js"></script>
+</body>
+</html>
